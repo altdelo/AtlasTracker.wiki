@@ -1,5 +1,3 @@
-
-## How to use
 ### Step 1 Open up program
 Donwload zip folder. In the folder there will be this readme text and a folder eith an EXE file. 
 You can put the exe file where ever you want on your pc. Where the exe is placed is the same place all timeCard data will be stored in a txt file
