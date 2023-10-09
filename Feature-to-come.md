@@ -1,3 +1,5 @@
+Here you can see what features are likely to come to next release and what features are planned to add to later release. If you have any suggestion add them to **Issues** or dm me on discord
+
 ##  Comming soon
 * System Tray functionality
 * Setting window
