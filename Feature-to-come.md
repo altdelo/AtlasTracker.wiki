@@ -3,6 +3,7 @@ Here you can see what features are likely to come to next release and what featu
 ##  Comming soon
 * System Tray functionality [#1](../issues/1)
 * Show time elapsed for current TimeCard
+* Repeating reminder for ex break, stretch, water ect [#2](../issues/2)
 
 ##  Comming in the future
 * Custom dialog window
@@ -10,4 +11,4 @@ Here you can see what features are likely to come to next release and what featu
 * Adding Font to Exe
 * Change dark/light mode
 * Setting window
-* Repeating reminder for ex break, stretch, water ect [#2](../issues/2)
+* Re-start Task
