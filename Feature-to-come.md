@@ -2,12 +2,12 @@ Here you can see what features are likely to come to next release and what featu
 
 ##  Comming soon
 * System Tray functionality [#1](../issues/1)
-* Setting window
-* Repeating reminder for ex break, stretch, water ect [#2](../issues/2)
-* Custom dialog window
-* Dynamic sizing for buttons
+* Show time elapsed for current TimeCard
 
 ##  Comming in the future
+* Custom dialog window
+* Dynamic sizing for buttons
 * Adding Font to Exe
 * Change dark/light mode
-* Show time elapsed for current TimeCard
+* Setting window
+* Repeating reminder for ex break, stretch, water ect [#2](../issues/2)
