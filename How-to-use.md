@@ -13,6 +13,8 @@ For easy acess i would suggest to create a shortcut by rightclicking and pressin
 
 
 ### Step 2
+Open the AtlasTracker shortcut you just created and this is the main screen of the app. 
+
 Then you press a TimeCard that fit what you are going to start. And start your meeting/break/task!
 
 Here you can choose to minimize window or press close (X at the top) and it will put in the background and added to your *system Tray* either like examples bellow. Double click it to open AtlasTracker again. 
