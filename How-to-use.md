@@ -1,4 +1,4 @@
-If its your first time i suggest going to How to Set up
+If its your first time i suggest going to [Getting Started](https://github.com/altdelo/AtlasTracker/wiki/How-to-Setup)
 
 ### Step 1 Open Atlas Tracker
 Open the AtlasTracker shortcut you just created and this is the main screen of the app. 
