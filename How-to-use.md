@@ -20,8 +20,7 @@ Open the AtlasTracker shortcut you just created and this is the main screen of t
 
 Then you press a TimeCard that fit what you are going to start. And start your meeting/break/task!
 
-![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4bbda010-b4d4-4926-92fd-3a03065ca9b5)
-![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4304cd2d-9fcb-4109-b224-35fa3e608d04)
+
  
 
 ### Step 3 Start a TimeCard
@@ -44,5 +43,8 @@ If you want to quit AtlasTracker but dont want to end your day you can press X t
 
 
 
+# Settings
+## System Tray
 
-
+![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4bbda010-b4d4-4926-92fd-3a03065ca9b5)
+![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4304cd2d-9fcb-4109-b224-35fa3e608d04)
