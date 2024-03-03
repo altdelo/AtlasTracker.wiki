@@ -1,30 +1,17 @@
-### Step 1 UnZip folder
-After downloaded the AtlasTracker-main.zip its time to unzip it.
-Go into AtlasTracker-main.zip -> AtlasTracker-main -> StartHere 
-Create own folder anywhere on your PC, to keep all data with your Meetings/Tasks/Breaks
-Everything in *StartHere* you can copy into your own folder you just created.
+If its your first time i suggest going to How to Set up
 
-![image](https://github.com/altdelo/AtlasTracker/assets/75321626/653c701a-a43c-4374-9736-3df705d80311)
-
-For easy acess i would suggest to create a shortcut by rightclicking and pressing 
-"Create shortcut" And you can drag it to your deskstop
-
-<img src="https://github.com/altdelo/AtlasTracker/assets/75321626/2b707db1-6dcc-43ca-9e50-9e6a4fe88b07" width="200"/>
-
-
-### Step 2 Open Atlas Tracker
+### Step 1 Open Atlas Tracker
 Open the AtlasTracker shortcut you just created and this is the main screen of the app. 
 
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4cc45358-f4b1-43b5-b60b-5aa1a285e604)
 
-### Step 3 Start a TimeCard
+### Step 2 Start a TimeCard
 Choose what to start a Meeting or a Task or Other. When starting a TimeCard first you have to give the card a name. 
 You can always pause your TimeCard and aunpause when you are back.
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/ea340b2a-fe49-4d5e-b666-c6b11495edc2)
 
 
-
-### Step 4 Finnish TimeCard
+### Step 3 Finnish TimeCard
 When you are done with the current TimeCard press Finnish and you will have to write down what you did during the TimeCard. If you regret pressing finnish just press Cancle and it will go back to your TimeCard. Right when you press Finnish it will Pause your TimeCard, pressing Cancle it will unPause it for you. Fill in your description and then press OK
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/8ba4d1fa-6b4f-464f-8fb9-276572eff99f)
 
