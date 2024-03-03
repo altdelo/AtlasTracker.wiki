@@ -25,8 +25,7 @@ Copy paste this to your task tracker website of choice
 ### Quit AtlasTracker
 If you want to quit AtlasTracker but dont want to end your day you can press X to close the window. Then the txt file will not open
 
-![image](https://github.com/altdelo/AtlasTracker/assets/75321626/3d3d4f87-5654-49d9-9189-c0265f67f743)
-
+![Atlas_Tracker_Quit](https://github.com/altdelo/AtlasTracker/assets/75321626/d5b4ebbd-cc6c-4b54-90a4-1c43f8a539b7)
 
 
 # Settings
