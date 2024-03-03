@@ -19,19 +19,14 @@ Open the AtlasTracker shortcut you just created and this is the main screen of t
 
 ### Step 3 Start a TimeCard
 Choose what to start a Meeting or a Task or Other. When starting a TimeCard first you have to give the card a name. 
+You can always pause your TimeCard and aunpause when you are back.
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/ea340b2a-fe49-4d5e-b666-c6b11495edc2)
 
-You can always pause your TimeCard and aunpause when you are back.
+
 
 ### Step 4 Finnish TimeCard
-When you are done with the current TimeCard press Finnish and you will have to write down what you did during the TimeCard. If you regret pressing finnish just press Cancle and it will go back to your TimeCard. Right when you press Finnish it will Pause your TimeCard, pressing Cancle it will unPause it for you. 
+When you are done with the current TimeCard press Finnish and you will have to write down what you did during the TimeCard. If you regret pressing finnish just press Cancle and it will go back to your TimeCard. Right when you press Finnish it will Pause your TimeCard, pressing Cancle it will unPause it for you. Fill in your description and then press OK
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/8ba4d1fa-6b4f-464f-8fb9-276572eff99f)
-
-
-When you are done you open up the AtlasTracker Window again and press the button that you are back form your activity.
-If your TimeCard was break then super you are done!
-If it was a meeting or break TimeCard read below!
-Then new window appear to write some notes on what you did during the meeting/task and then press OK button
 
 ### Step 4 End Day
 
