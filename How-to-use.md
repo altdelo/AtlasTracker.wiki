@@ -15,16 +15,16 @@ For easy acess i would suggest to create a shortcut by rightclicking and pressin
 ### Step 2
 Open the AtlasTracker shortcut you just created and this is the main screen of the app. 
 
-Then you press a TimeCard that fit what you are going to start. And start your meeting/break/task!
+![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4cc45358-f4b1-43b5-b60b-5aa1a285e604)
 
-Here you can choose to minimize window or press close (X at the top) and it will put in the background and added to your *system Tray* either like examples bellow. Double click it to open AtlasTracker again. 
-Alternativ you can right click and press show window. 
+
+Then you press a TimeCard that fit what you are going to start. And start your meeting/break/task!
 
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4bbda010-b4d4-4926-92fd-3a03065ca9b5)
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/4304cd2d-9fcb-4109-b224-35fa3e608d04)
  
 
-### Step 3
+### Step 3 Start a TimeCard
 When you are done you open up the AtlasTracker Window again and press the button that you are back form your activity.
 If your TimeCard was break then super you are done!
 If it was a meeting or break TimeCard read below!
