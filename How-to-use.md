@@ -20,12 +20,10 @@ When you are done with the current TimeCard press Finnish and you will have to w
 When your day is over and no more TimeCards need to be used you press End Day button and the txt file with all your timeCard information opens up
 Copy paste this to your task tracker website of choice
 
-![Atlas_Tracker](https://github.com/altdelo/AtlasTracker/assets/75321626/4c39dc4d-a724-497a-bd49-7ca0cd58a185)
+![Atlas_Tracker_Quit](https://github.com/altdelo/AtlasTracker/assets/75321626/d5b4ebbd-cc6c-4b54-90a4-1c43f8a539b7)
 
 ### Quit AtlasTracker
 If you want to quit AtlasTracker but dont want to end your day you can press X to close the window. Then the txt file will not open
-
-![Atlas_Tracker_Quit](https://github.com/altdelo/AtlasTracker/assets/75321626/d5b4ebbd-cc6c-4b54-90a4-1c43f8a539b7)
 
 
 # Settings
