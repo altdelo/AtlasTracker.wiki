@@ -11,8 +11,6 @@ For easy acess i would suggest to create a shortcut by rightclicking and pressin
 
 <img src="https://github.com/altdelo/AtlasTracker/assets/75321626/2b707db1-6dcc-43ca-9e50-9e6a4fe88b07" width="200"/>
 
-### Step 2 Start day
-Sart using AtlasTracker by hitting the Start Day button!
 
 ### Step 2
 Then you press a TimeCard that fit what you are going to start. And start your meeting/break/task!
