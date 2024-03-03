@@ -20,6 +20,7 @@ Open the AtlasTracker shortcut you just created and this is the main screen of t
 ### Step 3 Start a TimeCard
 Choose what to start a Meeting or a Task or Other. When starting a TimeCard first you have to give the card a name. 
 ![image](https://github.com/altdelo/AtlasTracker/assets/75321626/ea340b2a-fe49-4d5e-b666-c6b11495edc2)
+
 You can always pause your TimeCard and aunpause when you are back.
 
 ### Step 4 Finnish TimeCard
