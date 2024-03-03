@@ -1,4 +1,4 @@
-### Step 1 UnZip folder
+# UnZip folder
 After downloaded the AtlasTracker-main.zip its time to unzip it.
 Go into AtlasTracker-main.zip -> AtlasTracker-main -> StartHere 
 Create own folder anywhere on your PC, to keep all data with your Meetings/Tasks/Breaks
